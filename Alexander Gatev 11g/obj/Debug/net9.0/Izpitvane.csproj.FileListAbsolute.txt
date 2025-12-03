@@ -1,0 +1,14 @@
+C:\Users\Student\Desktop\Areg Kazaryan nomer 6 10v\Izpitvane\bin\Debug\net9.0\Izpitvane.exe
+C:\Users\Student\Desktop\Areg Kazaryan nomer 6 10v\Izpitvane\bin\Debug\net9.0\Izpitvane.deps.json
+C:\Users\Student\Desktop\Areg Kazaryan nomer 6 10v\Izpitvane\bin\Debug\net9.0\Izpitvane.runtimeconfig.json
+C:\Users\Student\Desktop\Areg Kazaryan nomer 6 10v\Izpitvane\bin\Debug\net9.0\Izpitvane.dll
+C:\Users\Student\Desktop\Areg Kazaryan nomer 6 10v\Izpitvane\bin\Debug\net9.0\Izpitvane.pdb
+C:\Users\Student\Desktop\Areg Kazaryan nomer 6 10v\Izpitvane\obj\Debug\net9.0\Izpitvane.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Student\Desktop\Areg Kazaryan nomer 6 10v\Izpitvane\obj\Debug\net9.0\Izpitvane.AssemblyInfoInputs.cache
+C:\Users\Student\Desktop\Areg Kazaryan nomer 6 10v\Izpitvane\obj\Debug\net9.0\Izpitvane.AssemblyInfo.cs
+C:\Users\Student\Desktop\Areg Kazaryan nomer 6 10v\Izpitvane\obj\Debug\net9.0\Izpitvane.csproj.CoreCompileInputs.cache
+C:\Users\Student\Desktop\Areg Kazaryan nomer 6 10v\Izpitvane\obj\Debug\net9.0\Izpitvane.dll
+C:\Users\Student\Desktop\Areg Kazaryan nomer 6 10v\Izpitvane\obj\Debug\net9.0\refint\Izpitvane.dll
+C:\Users\Student\Desktop\Areg Kazaryan nomer 6 10v\Izpitvane\obj\Debug\net9.0\Izpitvane.pdb
+C:\Users\Student\Desktop\Areg Kazaryan nomer 6 10v\Izpitvane\obj\Debug\net9.0\Izpitvane.genruntimeconfig.cache
+C:\Users\Student\Desktop\Areg Kazaryan nomer 6 10v\Izpitvane\obj\Debug\net9.0\ref\Izpitvane.dll
